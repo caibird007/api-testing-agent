@@ -1,0 +1,9 @@
+[project]
+name = "api-testing-agent"
+version = "0.1.0"
+description = "API Test Generator - Generate pytest from Swagger/Postman"
+requires-python = ">=3.11"
+dependencies = [
+    "pytest",
+    "requests",
+]

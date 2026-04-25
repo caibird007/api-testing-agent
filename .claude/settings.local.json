@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(python3 *)",
+      "Bash(uv --version)",
+      "Bash(uv init *)",
+      "Bash(pytest tests/swagger/test_api.py -v)",
+      "Bash(pip install *)",
+      "Bash(pip3 install *)",
+      "Bash(uv pip *)",
+      "Bash(uv run *)"
+    ]
+  }
+}

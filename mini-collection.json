@@ -1,0 +1,7 @@
+{
+  "info": {"name": "Test API", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "item": [
+    {"name": "Get User", "request": {"method": "GET", "url": "https://httpbin.org/get"}},
+    {"name": "Create User", "request": {"method": "POST", "url": "https://httpbin.org/post", "body": {"mode": "raw", "raw": "{\"name\": \"test\"}"}}}
+  ]
+}
